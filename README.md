@@ -1,5 +1,5 @@
 # rag-web-scrapper-ai
-LLM with RAG using web scrapper
+LLM with RAG using faiss db and pdf data search
 
 rag-faiss-search-app/
 │
