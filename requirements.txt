@@ -1,0 +1,9 @@
+googlesearch-python
+requests
+beautifulsoup4
+sentence-transformers
+faiss-cpu
+pdfplumber
+numpy
+google-genai
+python-dotenv
